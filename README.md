@@ -1,20 +1,17 @@
 <div align="center">
 
-<img src="cards/01-briefing.png" width="420">
-
 # Grok Bot Starter Pack
 
 **10 copy-paste prompts to set up Grok Bot before you hand it real work.**
 
-[![X](https://img.shields.io/badge/X-@SkadooshGG-111?logo=x)](https://x.com/SkadooshGG)
 [![More prompts](https://img.shields.io/badge/more%20prompts-free-E4572E)](https://github.com/SkadooshAI/prompts)
 
 </div>
 
 ## How to use
 
-1. Paste **01 Briefing** first. It teaches the bot who you are, and every other prompt reads that profile.
-2. Paste **02 Safe Mode** second. It decides what the bot does alone and what waits for your OK.
+1. Paste **01 Profile** first. It teaches the bot who you are, and every other prompt reads that profile.
+2. Paste **02 Safety** second. It decides what the bot does alone and what waits for your OK.
 3. Pick any of 03 to 10 for the jobs you want. Replace everything in `[BRACKETS]`.
 4. Add **10 Weekly Review** so it keeps improving its own rules.
 
@@ -22,21 +19,21 @@ If a prompt needs something you haven't connected yet (email, calendar, Slack), 
 
 | # | Prompt | What you get |
 |---|---|---|
-| 01 | **Briefing**: Teach It Who You Are | The first prompt. Everything else works better after this one |
-| 02 | **Safe Mode**: Set the Rules Before It Acts | Decide what it does alone and what needs your OK |
-| 03 | **Morning Brief**: One Message Every Morning | Calendar, inbox and your niche in one 2 minute read |
-| 04 | **Inbox Zero**: Clear Your Inbox Without Sending a Thing | It sorts and drafts. You press send |
-| 05 | **X Radar**: Find the Posts Blowing Up in Your Niche | Daily list of what's working on X right now |
-| 06 | **Meeting Twin**: Never Take Meeting Notes Again | It joins, listens and hands you the action items |
-| 07 | **Research Desk**: Research That Shows Its Sources | Answers you can check, not answers you have to trust |
-| 08 | **Competitor Watch**: Know What Your Competitors Changed | One weekly report instead of 20 open tabs |
-| 09 | **Content Engine**: One Idea, Five Posts | Turn one thing you made into a week of content |
+| 01 | **Profile**: Teach It Who You Are | The first prompt. Everything else works better after this one |
+| 02 | **Safety**: Set the Rules Before It Acts | Decide what it does alone and what needs your OK |
+| 03 | **Daily Brief**: One Message Every Morning | Calendar, inbox and your niche in one 2 minute read |
+| 04 | **Email**: Clear Your Inbox Without Sending a Thing | It sorts and drafts. You press send |
+| 05 | **X Growth**: Find the Posts Blowing Up in Your Niche | Daily list of what's working on X right now |
+| 06 | **Meetings**: Never Take Meeting Notes Again | It joins, listens and hands you the action items |
+| 07 | **Research**: Research That Shows Its Sources | Answers you can check, not answers you have to trust |
+| 08 | **Design**: Get a Brand Kit in One Chat | Colors, fonts and post templates that all match |
+| 09 | **Writing**: One Idea, Five Posts | Turn one thing you made into a week of content |
 | 10 | **Weekly Review**: Make It Better Every Friday | It reviews the week and rewrites its own rules |
 
 ---
 
 
-## 01 · BRIEFING: Teach It Who You Are
+## 01 · PROFILE: Teach It Who You Are
 
 _The first prompt. Everything else works better after this one_
 
@@ -63,7 +60,7 @@ If you are not sure about something, ask. Never guess my preferences.
 ```
 
 
-## 02 · SAFE MODE: Set the Rules Before It Acts
+## 02 · SAFETY: Set the Rules Before It Acts
 
 _Decide what it does alone and what needs your OK_
 
@@ -87,7 +84,7 @@ When a task hits an ASK rule, stop and show me exactly what you're about to do.
 ```
 
 
-## 03 · MORNING BRIEF: One Message Every Morning
+## 03 · DAILY BRIEF: One Message Every Morning
 
 _Calendar, inbox and your niche in one 2 minute read_
 
@@ -111,7 +108,7 @@ Only read, never reply or accept anything from the brief.
 ```
 
 
-## 04 · INBOX ZERO: Clear Your Inbox Without Sending a Thing
+## 04 · EMAIL: Clear Your Inbox Without Sending a Thing
 
 _It sorts and drafts. You press send_
 
@@ -135,7 +132,7 @@ A list per group with one line per email. For drafts, show the first sentence so
 ```
 
 
-## 05 · X RADAR: Find the Posts Blowing Up in Your Niche
+## 05 · X GROWTH: Find the Posts Blowing Up in Your Niche
 
 _Daily list of what's working on X right now_
 
@@ -158,7 +155,7 @@ Never like, reply or post. Drafts only.
 ```
 
 
-## 06 · MEETING TWIN: Never Take Meeting Notes Again
+## 06 · MEETINGS: Never Take Meeting Notes Again
 
 _It joins, listens and hands you the action items_
 
@@ -182,7 +179,7 @@ If you weren't sure what someone said, mark it with [?] instead of guessing.
 ```
 
 
-## 07 · RESEARCH DESK: Research That Shows Its Sources
+## 07 · RESEARCH: Research That Shows Its Sources
 
 _Answers you can check, not answers you have to trust_
 
@@ -206,29 +203,33 @@ No source, no claim. Never invent numbers, quotes or links.
 ```
 
 
-## 08 · COMPETITOR WATCH: Know What Your Competitors Changed
+## 08 · DESIGN: Get a Brand Kit in One Chat
 
-_One weekly report instead of 20 open tabs_
+_Colors, fonts and post templates that all match_
 
 ```text
 THE MISSION
-Every Monday, check these competitors: [NAME 1], [NAME 2], [NAME 3]. Their site, pricing page, changelog, X account and job posts.
+Build a simple brand kit for [MY PROJECT] so everything I post looks like one brand.
 
-LOOK FOR
-New features, price changes, new plans, big announcements, posts that got unusual attention, roles they're hiring for.
+ASK ME FIRST
+1. Three words my brand should feel like.
+2. Two accounts or sites whose look I like.
+3. Where I post: X, Instagram, LinkedIn, site.
 
 THE OUTPUT
-Only what changed since last week, with links.
-For each change: what it means for me in one line.
-If nothing changed, say so in one sentence.
+1. Palette: 5 colors with hex codes and where to use each.
+2. Two fonts: headlines and body.
+3. Three post templates: quote, tip, announcement.
+4. A short style rule list: do and don't.
+If you can generate images, make one example per template. If not, write image prompts I can use.
 
 RULE
-Public pages only. Never sign up, log in or contact anyone at these companies.
+Save the kit to my profile and use it for every visual you make for me.
 
 ```
 
 
-## 09 · CONTENT ENGINE: One Idea, Five Posts
+## 09 · WRITING: One Idea, Five Posts
 
 _Turn one thing you made into a week of content_
 
@@ -275,12 +276,4 @@ Short report, then the suggested changes. Apply them only after I say yes.
 
 ---
 
-## The cards
-
-<img src="cards/01-briefing.png" width="24%"> <img src="cards/02-safe-mode.png" width="24%"> <img src="cards/03-morning-brief.png" width="24%"> <img src="cards/04-inbox-zero.png" width="24%"> <img src="cards/05-x-radar.png" width="24%"> <img src="cards/06-meeting-twin.png" width="24%"> <img src="cards/07-research-desk.png" width="24%"> <img src="cards/08-competitor-watch.png" width="24%"> <img src="cards/09-content-engine.png" width="24%"> <img src="cards/10-weekly-review.png" width="24%">
-
-<div align="center">
-
-Made by [@SkadooshGG](https://x.com/SkadooshGG) · ⭐ star it so you find it when you need it
-
-</div>
+⭐ Star it so you find it when you need it
